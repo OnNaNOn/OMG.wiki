@@ -26,8 +26,7 @@ https://github.com/daaaayeah/oss-moayoung/wiki
 
 ## ERD
 
-![Copy of ONO COM (1)](https://user-images.githubusercontent.com/64416833/202631453-b2fd0897-7404-40aa-bb17-ade1d40d5be3.png)
-
+![Copy of ONO COM (4)](https://user-images.githubusercontent.com/102216495/204067728-b298826a-eb93-464c-a107-15f92f6c375d.png)
 </br>
 
 ## API
