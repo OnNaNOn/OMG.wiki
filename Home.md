@@ -1,7 +1,3 @@
-참고할만한 곳들
-https://github.com/baedal-project/baedal/wiki/%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4
-https://github.com/daaaayeah/oss-moayoung/wiki
-
 # <div align="center"> ON&ON.com 프로젝트 </div>
 
 ### <div align="center"> 📆 2022.11.04 ~ 2022.12.16 </div>
