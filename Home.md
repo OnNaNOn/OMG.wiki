@@ -22,7 +22,7 @@
 
 ## ERD
 
-![Copy of ONO COM (6)](https://user-images.githubusercontent.com/102216495/205254510-ff323146-d85c-4829-b400-64184475a1cb.png)
+![image](https://user-images.githubusercontent.com/102216495/208284349-50c68465-32cb-4e87-8fcf-ee136b94de81.png)
 </br>
 
 ## API
